@@ -1,0 +1,158 @@
+GOULM - LICENCIA PROPIETARIA Y TÉRMINOS DE USO (EULA)
+
+Copyright (c) 2026 Luis Rondón (LRGolden). Todos los derechos reservados.
+
+Goulm ("el Software") es un Entorno Integrado de Agente (AIE - Agent Integrated
+Environment) de ingeniería de software capaz de ejecutarse en modo interactivo
+(TUI/GUI), como motor de ejecución no interactivo en scripts y pipelines
+(`goulm run`), como servidor de herramientas mediante el protocolo MCP (Model
+Context Protocol), o como motor integrado por otros agentes y flujos de trabajo,
+operando tanto con modelos de lenguaje en la nube como con modelos locales.
+
+El código fuente del Software es PROPIETARIO y PRIVADO. No se otorga ningún
+derecho de copia, redistribución, modificación ni ingeniería inversa del
+código fuente.
+
+===============================================================================
+1. OTORGAMIENTO DE LICENCIA DE USO
+===============================================================================
+
+Se otorga una licencia limitada, revocable, no exclusiva, intransferible y
+personal para descargar, instalar y ejecutar los binarios oficiales del
+Software, estrictamente sujeta a los términos, condiciones y límites de este
+documento.
+
+===============================================================================
+2. USO GRATUITO PERMITIDO (INDIVIDUALES, FREELANCERS Y ACADÉMICOS)
+===============================================================================
+
+El uso gratuito sin costo de licencia está reservado EXCLUSIVAMENTE para:
+
+a) Desarrolladores individuales e independientes ("Indies") que utilicen el
+   Software para aprendizaje, proyectos personales, pasatiempos o software libre.
+b) Freelancers y trabajadores independientes que actúen a título estrictamente
+   individual (persona física o autónomo no societario), incluso si cobran
+   honorarios comerciales a clientes por su tiempo de ingeniería o por el código
+   desarrollado.
+c) Estudiantes, profesores e investigadores en instituciones educativas públicas
+   o sin fines de lucro para fines estrictamente académicos o de investigación.
+d) Cualquier modalidad operativa de Goulm (terminal interactiva, pipelines
+   `goulm run`, servidor MCP o con modelos locales como Ollama) siempre que
+   el ejecutor cumpla con las condiciones individuales descritas arriba.
+
+===============================================================================
+3. USO COMERCIAL Y EMPRESAS (LICENCIA COMERCIAL OBLIGATORIA)
+===============================================================================
+
+a) Se requiere una LICENCIA COMERCIAL obligatoria para:
+   - Toda persona jurídica, sociedad mercantil, corporación, entidad corporativa,
+     agencia, consultora, startup o empresa legalmente constituida.
+   - EMPRESAS UNIPERSONALES: Se incluye expresamente en esta obligación a las
+     empresas de una sola persona ("one-person companies", sociedades limitadas
+     unipersonales, LLCs unipersonales o cualquier estructura societaria
+     comercial registrada). Una persona que opera bajo una persona jurídica o
+     empresa constituida NO califica como desarrollador individual gratuito.
+   - Cualquier usuario, empleado o contratista que utilice el Software por
+     cuenta, encargo o en beneficio directo de una empresa o persona jurídica.
+
+b) ESTADO ACTUAL DE LAS LICENCIAS COMERCIALES:
+   - La infraestructura de venta y gestión de licencias comerciales se encuentra
+     en fase de desarrollo activo y no está disponible para adquisición
+     automatizada en este momento.
+   - Mientras la infraestructura de licencias comerciales no esté habilitada,
+     las empresas y personas jurídicas únicamente están autorizadas a utilizar
+     Goulm para EVALUACIÓN INTERNA Y PROTOTIPADO TÉCNICO TEMPORAL (máximo 30 días).
+     Para acuerdos corporativos previos o apoyo institucional, contactar al autor
+     (LRGolden).
+
+===============================================================================
+4. RESTRICCIONES OPERATIVAS Y PROTECCIÓN CONTRA REVENTA ("ANTI-WRAPPING")
+===============================================================================
+
+a) No se permite empaquetar, revender, alquilar, sublicenciar, exponer como API
+   pública o comercializar Goulm (ni sus salidas procesadas de forma automatizada)
+   como un servicio comercial derivado o plataforma SaaS para terceros sin un
+   contrato de licencia comercial especial emitido por LRGolden.
+b) La ejecución con modelos de inferencia locales (ej. Ollama, llama.cpp, vLLM)
+   no exime al usuario del cumplimiento de esta licencia. Los términos aplican
+   al software Goulm y no al peso del modelo de IA subyacente.
+c) Queda terminantemente prohibida la ingeniería inversa, descompilación o
+   desensamblado de los binarios, así como la elusión de verificaciones de
+   licencia o mecanismos de integridad.
+
+===============================================================================
+5. INTELIGENCIA ARTIFICIAL, SUPERVISIÓN ("HUMAN IN THE LOOP") Y COSTES DE API
+===============================================================================
+
+a) Goulm utiliza modelos de Inteligencia Artificial generativa para emitir
+   diagnósticos, generar código, ejecutar comandos en consola (`run_command`),
+   crear, editar o eliminar archivos y realizar commits en repositorios Git.
+b) Los modelos de IA son probabilísticos y pueden generar alucinaciones, errores
+   lógicos, vulnerabilidades de seguridad o comandos destructivos.
+c) SUPERVISIÓN OBLIGATORIA: El usuario es el único y absoluto responsable de
+   inspeccionar, validar y aprobar cada acción, comando y cambio en su sistema
+   antes de su ejecución. LRGolden no asume ninguna responsabilidad por pérdida
+   de datos, corrupción de código, eliminación de repositorios o caídas de
+   sistemas.
+d) COSTES DE API Y FACTURACIÓN: El usuario es el único responsable de los
+   costes, consumo de tokens, facturación y términos de servicio de los
+   proveedores de LLM que decida conectar (OpenAI, Anthropic, OpenRouter,
+   DeepSeek, etc.). En ningún caso LRGolden será responsable por consumos
+   inesperados de saldo o cuotas en APIs de terceros.
+e) TITULARIDAD DEL CÓDIGO GENERADO: El usuario retiene el 100% de los derechos de
+   propiedad intelectual sobre el código y proyectos que desarrolle utilizando
+   Goulm. LRGolden no reclama ningún derecho sobre las creaciones del usuario,
+   pero tampoco garantiza que las salidas del modelo de IA estén libres de
+   derechos de autor o licencias de terceros.
+
+===============================================================================
+6. EXCLUSIÓN TOTAL DE GARANTÍAS Y ACTIVIDADES DE ALTO RIESGO
+===============================================================================
+
+a) EL SOFTWARE SE PROPORCIONA "TAL CUAL" Y "SEGÚN DISPONIBILIDAD", SIN GARANTÍAS
+   DE NINGÚN TIPO, EXPRESAS O IMPLÍCITAS, INCLUYENDO PERO SIN LIMITARSE A
+   GARANTÍAS DE COMERCIABILIDAD, IDONEIDAD PARA UN PROPÓSITO DETERMINADO O NO
+   INFRACCIÓN.
+b) EN NINGÚN CASO LRGOLDEN SERÁ RESPONSABLE POR DAÑOS DIRECTOS, INDIRECTOS,
+   INCIDENTALES, ESPECIALES, CONSECUENTES O PUNITIVOS (INCLUYENDO PÉRDIDA DE
+   BENEFICIOS, INTERRUPCIÓN DE NEGOCIOS O PÉRDIDA DE DATOS).
+c) ACTIVIDADES DE ALTO RIESGO: El Software no es tolerante a fallos ni está
+   diseñado para su uso en entornos peligrosos que requieran seguridad a prueba
+   de fallos (sistemas de soporte vital, control de tráfico aéreo, instalaciones
+   nucleares o infraestructura crítica). Su uso en dichos entornos queda
+   estrictamente prohibido.
+
+===============================================================================
+7. INDEMNIZACIÓN Y EXONERACIÓN ("HOLD HARMLESS")
+===============================================================================
+
+El usuario acepta defender, indemnizar y mantener indemne a LRGolden frente a
+cualquier reclamación, demanda, daño, responsabilidad, coste o gasto (incluyendo
+honorarios legales) que surja directa o indirectamente de:
+a) El uso o mal uso del Software por parte del usuario.
+b) La ejecución de comandos generados por IA en sistemas propios o de terceros.
+c) La infracción de cualquier ley, derecho de propiedad intelectual o términos
+   de servicio de terceros.
+
+===============================================================================
+8. DONACIONES Y CANAL COMUNITARIO
+===============================================================================
+
+Las donaciones son contribuciones voluntarias a título gratuito para apoyar el
+mantenimiento del proyecto. No otorgan derechos de propiedad intelectual, no
+eximen a las empresas de adquirir licencias comerciales, ni modifican los
+términos de este contrato.
+
+===============================================================================
+9. IDIOMA PREVALENTE, LEY APLICABLE Y JURISDICCIÓN
+===============================================================================
+
+a) IDIOMA PREVALENTE (CONTROLLING LANGUAGE): Para comodidad del usuario, este
+   documento puede estar traducido a otros idiomas (inglés, portugués). En caso
+   de cualquier discrepancia, ambigüedad o conflicto de interpretación entre las
+   versiones, la versión en ESPAÑOL prevalecerá en todos los aspectos legales.
+b) LEY Y JURISDICCIÓN: Este acuerdo se rige por las leyes aplicables en la
+   jurisdicción de residencia del autor (LRGolden). Cualquier disputa se
+   someterá a los tribunales competentes de dicha jurisdicción.
+c) SEPARABILIDAD: Si alguna cláusula de este documento resulta inaplicable o
+   inválida, las cláusulas restantes permanecerán en pleno vigor y efecto.
