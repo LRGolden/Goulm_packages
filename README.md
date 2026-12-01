@@ -1,7 +1,7 @@
 # Goulm CLI — Terminal Agent Integrated Environment (AIE)
 
 <p align="center">
-  <strong>Fast. Lightweight. Private. An autonomous engineering agent built directly for your terminal.</strong>
+  <strong>Fast. Lightweight. Private. An autonomous engineering agent built directly for your terminal for Windows.</strong>
 </p>
 
 <p align="center">
